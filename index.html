@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mehmet. — AI Skill'leri, Rehberler &amp; Dijital Ürünler</title>
+    <meta
+      name="description"
+      content="Tak-çalıştır yapay zeka skill'leri, PDF rehberler, şablonlar ve minik dijital ürünler. Shopier güvencesiyle anında teslimat."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bg-canvas" aria-hidden="true">
+      <div class="bg-glow bg-glow-1"></div>
+      <div class="bg-glow bg-glow-2"></div>
+      <div class="bg-grid"></div>
+    </div>
+
+    <!-- Floating Glass Header -->
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="./" class="brand" id="brand-logo" aria-label="Ana Sayfa">
+          <span class="brand-name">Mehmet</span><span class="brand-dot">.</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Ana Menü">
+          <a href="#urunler" class="nav-link" data-home-anchor="urunler">Ürünler</a>
+          <a href="#nasil-calisir" class="nav-link" data-home-anchor="nasil-calisir">Nasıl Çalışır?</a>
+          <a href="#sss" class="nav-link" data-home-anchor="sss">SSS</a>
+        </nav>
+
+        <a href="#urunler" class="btn btn-dark btn-sm" id="header-cta" data-home-anchor="urunler">
+          <span>Ürünleri Gör</span>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 12h14"></path>
+            <path d="m12 5 7 7-7 7"></path>
+          </svg>
+        </a>
+      </div>
+    </header>
+
+    <!-- ANA SAYFA GÖRÜNÜMÜ -->
+    <main id="home-view">
+      <!-- Editorial Hero -->
+      <section class="hero container">
+        <div class="hero-pill">
+          <span class="live-dot" aria-hidden="true"></span>
+          <span id="hero-badge">Yeni içerikler & eğitimler yayında</span>
+        </div>
+
+        <h1 class="hero-title" id="hero-title">
+          Karmaşık işleri <em class="serif-accent">pratik sistemlere</em> dönüştüren eğitimler.
+        </h1>
+
+        <p class="hero-subtitle" id="hero-subtitle">
+          Teorik kalabalık yok. Doğrudan uygulayabileceğin video eğitimler, rehberler ve hazır şablonlar — tek tıkla satın al, anında eriş.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#urunler" class="btn btn-dark btn-lg" id="hero-primary-cta">
+            <span>Ürünleri Keşfet</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14"></path>
+              <path d="m12 5 7 7-7 7"></path>
+            </svg>
+          </a>
+          <a href="#nasil-calisir" class="btn btn-ghost btn-lg" id="hero-secondary-cta">
+            Nasıl Çalışır?
+          </a>
+        </div>
+
+        <!-- Bento Trust Strip -->
+        <div class="trust-bento" id="trust-bento"></div>
+      </section>
+
+      <!-- Dinamik Ürün Vitrini -->
+      <section class="section container" id="urunler">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Güncel Vitrin</span>
+            <h2 class="section-title">AI Skill'leri &amp; <em class="serif-accent">Dijital Ürünler</em></h2>
+          </div>
+          <div class="filter-bar" id="category-filters" role="tablist" aria-label="Ürün Kategorileri"></div>
+        </div>
+
+        <div class="products-grid" id="products-grid"></div>
+      </section>
+
+      <!-- Nasıl Çalışır? (3 Adım Bento) -->
+      <section class="section container" id="nasil-calisir">
+        <div class="section-head section-head-center">
+          <span class="eyebrow">Sıfır Bekleme</span>
+          <h2 class="section-title">Satın alma süreci <em class="serif-accent">30 saniye</em> sürer.</h2>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <span class="step-num">01</span>
+            <h3>Ürünü Seç</h3>
+            <p>İhtiyacın olan AI skill paketini, PDF rehberi veya şablonu seç, içeriğini incele.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">02</span>
+            <h3>Shopier ile Güvenli Öde</h3>
+            <p>Kredi kartına taksit veya banka kartıyla 256-bit SSL korumalı ödemeni tamamla.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">03</span>
+            <h3>Anında Eriş</h3>
+            <p>Ödeme onaylandığı saniye indirme ve izleme bağlantısı ekranına ve e-postana düşer.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- SSS -->
+      <section class="section container section-narrow" id="sss">
+        <div class="section-head section-head-center">
+          <span class="eyebrow">Aklında Kalmasın</span>
+          <h2 class="section-title">Sık Sorulan <em class="serif-accent">Sorular</em></h2>
+        </div>
+        <div class="faq-list" id="faq-list"></div>
+      </section>
+    </main>
+
+    <!-- DİNAMİK ÜRÜN SATIŞ SAYFASI (?urun=slug ile doğrudan açılır) -->
+    <main id="product-view" class="product-view hidden" aria-live="polite"></main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <a href="./" class="brand" id="footer-logo">
+            <span class="brand-name">Mehmet</span><span class="brand-dot">.</span>
+          </a>
+          <p class="footer-note">
+            Tüm ödemeler Shopier güvenli ödeme altyapısı üzerinden alınır.
+          </p>
+        </div>
+        <div class="footer-links" id="footer-socials"></div>
+      </div>
+    </footer>
+
+    <!-- Kopyalandı Toast Bildirimi -->
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="data/store.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
