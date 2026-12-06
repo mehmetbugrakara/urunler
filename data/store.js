@@ -84,7 +84,7 @@ window.PRODUCTS = [
     price: 400,
     oldPrice: 1000,
     currency: "₺",
-    shopierUrl: "https://www.shopier.com/", // <-- Shopier 'egitim' ürün linkini yapıştır
+    shopierUrl: "https://www.shopier.com/mehmetbugrakara/53902039",
     deliveryNote: "Ödeme sonrası anında dijital paket (Bootcamp + 3 ileri bonus rehber)",
     theme: "cobalt",
     stats: ["Ana Bootcamp Rehberi", "+3 İleri Bonus", "Anında İndirme"],
@@ -113,7 +113,7 @@ window.PRODUCTS = [
     price: 280,
     oldPrice: 650,
     currency: "₺",
-    shopierUrl: "https://www.shopier.com/", // <-- Shopier 'claude' ürün linkini yapıştır
+    shopierUrl: "https://www.shopier.com/mehmetbugrakara/53902076",
     deliveryNote: "Ödeme sonrası anında 4'lü dijital rehber & kurulum paketi",
     theme: "amber",
     stats: ["4 Kaynak Bir Arada", "Prompt Atlası", "Token Tasarrufu"],
@@ -142,7 +142,7 @@ window.PRODUCTS = [
     price: 200,
     oldPrice: 500,
     currency: "₺",
-    shopierUrl: "https://www.shopier.com/", // <-- Shopier 'yetenek' ürün linkini yapıştır
+    shopierUrl: "https://www.shopier.com/mehmetbugrakara/53902122",
     deliveryNote: "Ödeme sonrası anında ZIP indirme + 2 dakikalık kurulum kılavuzu",
     theme: "emerald",
     stats: ["Hazır SKILL.md Seti", "Tak-Çalıştır ZIP", "Kurulum Rehberi"],
@@ -171,7 +171,7 @@ window.PRODUCTS = [
     price: 150,
     oldPrice: 350,
     currency: "₺",
-    shopierUrl: "https://www.shopier.com/", // <-- Shopier 'otomasyon' ürün linkini yapıştır
+    shopierUrl: "https://www.shopier.com/mehmetbugrakara/53902287",
     deliveryNote: "Ödeme sonrası anında rehber & iş akışı şablonu teslimatı",
     theme: "slate",
     stats: ["Adım Adım Akış", "İçerik Şablonları", "Anında Erişim"],
