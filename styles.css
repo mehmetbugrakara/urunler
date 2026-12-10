@@ -502,6 +502,11 @@ button {
   color: #0f172a;
 }
 
+.card-cover[data-theme="violet"] {
+  background: linear-gradient(135deg, #faf5ff 0%, #ede9fe 55%, #e0e7ff 100%);
+  color: #5b21b6;
+}
+
 .card-cover::after {
   content: "";
   position: absolute;

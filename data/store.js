@@ -10,6 +10,7 @@
  *   - "yetenek"   -> https://seninsiten.com/?urun=yetenek
  *   - "claude"    -> https://seninsiten.com/?urun=claude
  *   - "otomasyon" -> https://seninsiten.com/?urun=otomasyon
+ *   - "asistan"   -> https://seninsiten.com/?urun=asistan
  */
 
 window.SITE_CONFIG = {
@@ -165,26 +166,55 @@ window.PRODUCTS = [
     category: "Şablon & Araç",
     badge: "Hızlı Başlangıç",
     title: "AI ile İçerik Otomasyonu Rehberi",
-    subtitle: "YouTube ve sosyal medya içerik üretim sürecini yapay zeka ile sistemleştiren pratik akış.",
+    subtitle: "Veri çekmeden video render'a, YouTube Shorts ve Instagram Reels otomatik paylaşımından Yorum→DM botuna tam sistem.",
     description:
-      "Fikir bulma, metin hazırlama, içerik paketleme ve yayın sürecinde saatler kaybetme. Kendi üretim iş akışından süzülen bu rehberle içeriklerini çok daha hızlı, tutarlı ve sürdürülebilir bir sisteme bağla.",
+      "İçerik üretimini ve paylaşımını tek tek elle yapma. Skill pipeline ile veriden metne ve videoya giden üretim hattını, resmi API'lerle YouTube Shorts ve Instagram Reels otomatik paylaşım kuyruğunu (GitHub Actions / Google Drive) ve ücretsiz Yorum→DM botu mimarisini tek rehberde öğren.",
     price: 150,
     oldPrice: 350,
     currency: "₺",
     shopierUrl: "https://www.shopier.com/mehmetbugrakara/53902287",
-    deliveryNote: "Ödeme sonrası anında rehber & iş akışı şablonu teslimatı",
+    deliveryNote: "Ödeme sonrası anında 8 aşamalı interaktif HTML + PDF rehber teslimatı",
     theme: "slate",
-    stats: ["Adım Adım Akış", "İçerik Şablonları", "Anında Erişim"],
+    stats: ["8 Aşamalı Sistem", "YT + IG Oto-Paylaşım", "Yorum→DM Botu"],
     highlights: [
-      "YouTube ve kısa video (Reels/Shorts) için uçtan uca üretim iş akışı",
-      "Yapay zeka destekli fikir, senaryo ve başlık üretim şablonları",
-      "Tek içerikten birden fazla platforma çıktı alma stratejisi",
-      "Haftalık düzenli üretim için sade kontrol listesi",
+      "Skill pipeline mimarisi: veri toplama, doğrulama, anlatım sesi kodlama ve video render katmanı",
+      "YouTube Data API v3 + Instagram Login API ile bilgisayar kapalıyken otomatik video paylaşımı",
+      "GitHub Actions + Google Drive kuyruğu ve çift paylaşım koruması (durum.json)",
+      "Ücretsiz ManyChat alternatifi: Meta Webhook + Node.js ile Yorum→DM otomasyon mimarisi",
     ],
     forWho: [
       "YouTube, Instagram veya X için düzenli içerik üretmek isteyenler",
       "Tam zamanlı işinin yanında içerik üretimini hızlandırmak isteyenler",
       "Düşük bütçeyle hemen uygulanabilir bir otomasyon sistemi kurmak isteyenler",
+    ],
+  },
+  {
+    id: "asistan",
+    active: true,
+    featured: true,
+    category: "AI Skill",
+    badge: "Yeni Ürün",
+    title: "AI İş Hatırlatıcı & Günlük Özet Skill Paketi",
+    subtitle: "Outlook, Teams, Gmail ve toplantı transkriptlerinden sana paslanan işleri otomatik yakalayan AI asistanı.",
+    description:
+      "Günde onlarca mail, sohbet ve bildirim arasında kritik görevleri kaçırma. AI İş Hatırlatıcı skill'i bülten ve reklam gürültüsünü otomatik eler; sadece sana atanan, cevap bekleyen veya son tarihi olan işleri önceliklendirip her gün belirlediğin saatte önüne koyar.",
+    price: 200,
+    oldPrice: 500,
+    currency: "₺",
+    shopierUrl: "https://www.shopier.com/mehmetbugrakara/54066848",
+    deliveryNote: "Ödeme sonrası anında ZIP indirme (is-hatirlatici/SKILL.md + 2 dk Kurulum PDF'i)",
+    theme: "violet",
+    stats: ["8 Adım Kurulum", "Salt Okunur", "Tak-Çalıştır"],
+    highlights: [
+      "Outlook mail/takvim, Teams sohbet & toplantı transkriptleri, Gmail, Drive, GitHub PR ve AI ajanları taraması",
+      "8 adımlı etkileşimli ilk kurulum: VIP kişiler, susturulacak kaynaklar, hassas konular ve günlük özet saati",
+      "Akıllı sistem raporu filtresi: sadece hata/uyarı varsa bildirir",
+      "Salt okunur %100 gizlilik: mail göndermez, silmez, veriler yalnızca kendi bilgisayarında kalır",
+    ],
+    forWho: [
+      "Outlook, Teams ve Gmail yoğunluğunda kritik mailleri ve görevleri kaçırmak istemeyenler",
+      "Toplantı transkriptlerinde kendisine atanan aksiyonları otomatik takip etmek isteyenler",
+      "Kendi bilgisayarında güvenli ve salt okunur çalışan bir AI iş asistanı arayanlar",
     ],
   },
 ];
